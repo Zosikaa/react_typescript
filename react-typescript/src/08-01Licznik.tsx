@@ -11,7 +11,7 @@ type LicznikProps = {
 };
 
 function Licznik({ poczatek }: LicznikProps) {
-  return <p>{poczatek}</p>;
+  return <p> {poczatek} </p>;
 }
 
 export default Licznik;

@@ -12,7 +12,7 @@ type TekstProps = {
 }
 
 function Tekst({ tekst }: TekstProps) {
-    return <p>{zamienNaWielkieLitery(tekst)}</p>;
+    return <p> {zamienNaWielkieLitery(tekst)} </p>;
 }
 
 export default Tekst;
